@@ -1,0 +1,95 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "form": {
+        "type": "string"
+      },
+      "entityName": {
+        "type": "string"
+      },
+      "cik": {
+        "type": "string"
+      },
+      "fileDate": {
+        "type": "string"
+      },
+      "accessionNumber": {
+        "type": "string"
+      },
+      "location": {
+        "type": "string"
+      },
+      "sicCode": {
+        "type": "string"
+      },
+      "description": {
+        "type": "string"
+      },
+      "filingUrl": {
+        "type": "string"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "SEC Filings Overview",
+      "transformation": {
+        "fields": [
+          "form",
+          "entityName",
+          "cik",
+          "fileDate",
+          "accessionNumber",
+          "location",
+          "sicCode",
+          "description",
+          "filingUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "form": {
+            "label": "Form",
+            "format": "text"
+          },
+          "entityName": {
+            "label": "Entity / Issuer",
+            "format": "text"
+          },
+          "cik": {
+            "label": "CIK",
+            "format": "text"
+          },
+          "fileDate": {
+            "label": "Filing Date",
+            "format": "text"
+          },
+          "accessionNumber": {
+            "label": "Accession #",
+            "format": "text"
+          },
+          "location": {
+            "label": "Location",
+            "format": "text"
+          },
+          "sicCode": {
+            "label": "SIC",
+            "format": "text"
+          },
+          "description": {
+            "label": "Document / Description",
+            "format": "text"
+          },
+          "filingUrl": {
+            "label": "SEC Filing Link",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

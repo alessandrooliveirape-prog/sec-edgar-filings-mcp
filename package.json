@@ -1,0 +1,15 @@
+{
+  "name": "sec-edgar-filings-mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Fast, zero-proxy SEC EDGAR Form D, 10-K, 8-K, S-1, Form 4 & 13F-HR Intelligence Actor (MCP Ready).",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  },
+  "author": "b2bdataforge",
+  "license": "ISC"
+}

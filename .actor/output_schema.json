@@ -1,0 +1,16 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "SEC EDGAR Filings Output",
+  "properties": {
+    "filings": {
+      "type": "string",
+      "title": "SEC EDGAR Filings Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "runMetrics": {
+      "type": "string",
+      "title": "Run Metrics Summary",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/RUN_METRICS"
+    }
+  }
+}

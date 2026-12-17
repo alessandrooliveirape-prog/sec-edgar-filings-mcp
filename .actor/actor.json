@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "sec-edgar-filings-mcp",
+  "title": "SEC EDGAR Form D, 10-K, 8-K & Insider Filings Intelligence (MCP Ready)",
+  "description": "Extract real-time US SEC EDGAR filings \u2014 including Form D startup fundraising notices, 10-K/10-Q reports, 8-K material events, S-1 IPOs, Form 4 insider trades, and 13F-HR holdings \u2014 directly from the official SEC EFTS JSON API. Zero-proxy, keyless, and MCP-ready.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "./Dockerfile"
+}
